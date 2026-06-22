@@ -1,0 +1,34 @@
+<svg width="800" height="400" viewBox="0 0 800 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_449_2440)">
+<mask id="mask0_449_2440" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="800" height="400">
+<path d="M0 0H800V400H0V0Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_449_2440)">
+<path d="M1184 400C1184 620.914 1004.91 800 784 800C563.086 800 384 620.914 384 400C384 179.086 563.086 0 784 0C1004.91 0 1184 179.086 1184 400Z" fill="url(#paint0_radial_449_2440)"/>
+<path d="M721.501 419C443.425 419 218 193.576 218 -84.5C218 -362.574 443.425 -588 721.501 -588C999.577 -588 1225 -362.575 1225 -84.5C1225 193.577 999.577 419 721.501 419Z" fill="url(#paint1_linear_449_2440)" fill-opacity="0.25"/>
+<path d="M842 413C652.566 413 499 259.21 499 69.5C499 -120.21 652.566 -274 842 -274C1031.43 -274 1185 -120.21 1185 69.5C1185 259.21 1031.43 413 842 413Z" fill="url(#paint2_linear_449_2440)" fill-opacity="0.5"/>
+<path d="M923.5 413C784.601 413 672 300.176 672 161C672 21.825 784.601 -91 923.5 -91C1062.4 -91 1175 21.825 1175 161C1175 300.176 1062.4 413 923.5 413Z" fill="url(#paint3_linear_449_2440)"/>
+</g>
+</g>
+<defs>
+<radialGradient id="paint0_radial_449_2440" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(784 400) rotate(90) scale(362.404)">
+<stop offset="0.063" stop-color="#0026FF" stop-opacity="0.5"/>
+<stop offset="1" stop-color="#0026FF" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="paint1_linear_449_2440" x1="940.14" y1="182.482" x2="943.881" y2="372.008" gradientUnits="userSpaceOnUse">
+<stop offset="0.15" stop-color="#3D7EFF" stop-opacity="0"/>
+<stop offset="1" stop-color="#3D7EFF" stop-opacity="0.6"/>
+</linearGradient>
+<linearGradient id="paint2_linear_449_2440" x1="831.042" y1="99.632" x2="841.998" y2="416.435" gradientUnits="userSpaceOnUse">
+<stop offset="0.22" stop-color="#3D7EFF" stop-opacity="0"/>
+<stop offset="1" stop-color="#3D7EFF" stop-opacity="0.6"/>
+</linearGradient>
+<linearGradient id="paint3_linear_449_2440" x1="812.391" y1="122.818" x2="808.364" y2="355.124" gradientUnits="userSpaceOnUse">
+<stop offset="0.12" stop-color="#0064ED" stop-opacity="0"/>
+<stop offset="1" stop-color="#0064ED" stop-opacity="0.6"/>
+</linearGradient>
+<clipPath id="clip0_449_2440">
+<rect width="800" height="400" fill="white"/>
+</clipPath>
+</defs>
+</svg>
